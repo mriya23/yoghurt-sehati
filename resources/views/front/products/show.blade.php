@@ -238,7 +238,7 @@
     const productUnit = @json($product->unit ?? 'pcs');
     const productId = @json($product->id);
     const csrfToken = "{{ csrf_token() }}";
-    const baseWaUrl = "https://wa.me/6281329896732?text=";
+    const baseWaUrl = "https://wa.me/6285710170680?text=";
 
     function selectFlavor(flavor, btn) {
         // Reset styles for all buttons (Inactive State)

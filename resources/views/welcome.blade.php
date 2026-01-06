@@ -29,7 +29,7 @@
     </div>
 
     {{-- Dark Overlay --}}
-    <div class="absolute inset-0 bg-black/60 z-10"></div>
+    <div class="absolute inset-0 bg-black/75 z-10"></div>
 
     {{-- Content --}}
     <div class="relative z-20 text-center px-4 max-w-5xl mx-auto flex flex-col items-center justify-center h-full">
@@ -68,6 +68,20 @@
     </div>
 </section>
 
+{{-- PRODUCT CATALOG --}}
+<div id="produkSection" class="bg-gray-50 pt-24 pb-24 scroll-mt-20 relative z-20">
+    <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="1000">
+        <span class="inline-block px-4 py-2 bg-red-50 text-red-600 rounded-full text-sm font-bold tracking-wide mb-6 border border-red-100 shadow-sm">
+            PRODUK KAMI
+        </span>
+        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Katalog Pilihan</h2>
+        <div class="w-24 h-1.5 bg-red-500 mx-auto rounded-full"></div>
+    </div>
+    <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <x-product-section :products="$products" />
+    </div>
+</div>
+
 {{-- ABOUT SECTION --}}
 <section id="tentangSection" class="py-24 bg-white scroll-mt-20 overflow-hidden">
     <div class="max-w-7xl mx-auto px-6">
@@ -75,7 +89,7 @@
             {{-- Image --}}
             <div class="w-full relative" data-aos="fade-right" data-aos-duration="1000">
                 <div class="absolute -inset-4 bg-gradient-to-tr from-red-100 to-red-50 rounded-[2rem] transform rotate-2 shadow-inner"></div>
-                <img src="{{ asset('images/tentang_yoghurt.png') }}" 
+                <img src="{{ asset('images/tentang_yoghurt.jpeg') }}" 
                      alt="Tentang Kami" 
                      class="relative w-full rounded-2xl shadow-2xl object-cover h-[400px] lg:h-[500px]">
             </div>
@@ -93,14 +107,14 @@
                     Berawal dari industri rumahan, kami berkomitmen menghadirkan produk olahan susu fermentasi yang tidak hanya lezat tapi juga memberikan manfaat kesehatan nyata.
                 </p>
                 <div class="space-y-4">
-                    <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl border border-gray-100 transition hover:bg-red-50 hover:border-red-100 group">
-                        <div class="bg-white p-2 rounded-full shadow-sm text-red-500 group-hover:bg-red-500 group-hover:text-white transition">
+                    <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                        <div class="bg-white p-2 rounded-full shadow-sm text-red-500">
                              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
                         </div>
                         <span class="text-gray-700 font-medium text-lg">Tanpa Pengawet Buatan</span>
                     </div>
-                    <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl border border-gray-100 transition hover:bg-red-50 hover:border-red-100 group">
-                        <div class="bg-white p-2 rounded-full shadow-sm text-red-500 group-hover:bg-red-500 group-hover:text-white transition">
+                    <div class="flex items-center gap-4 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                        <div class="bg-white p-2 rounded-full shadow-sm text-red-500">
                             <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
                         </div>
                         <span class="text-gray-700 font-medium text-lg">100% Halal & Higienis</span>
@@ -111,22 +125,8 @@
     </div>
 </section>
 
-{{-- PRODUCT CATALOG --}}
-<div id="produkSection" class="bg-gray-50 pt-24 pb-24 scroll-mt-20 relative z-20">
-    <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="1000">
-        <span class="inline-block px-4 py-2 bg-red-50 text-red-600 rounded-full text-sm font-bold tracking-wide mb-6 border border-red-100 shadow-sm">
-            PRODUK KAMI
-        </span>
-        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Katalog Pilihan</h2>
-        <div class="w-24 h-1.5 bg-red-500 mx-auto rounded-full"></div>
-    </div>
-    <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-        <x-product-section :products="$products" />
-    </div>
-</div>
-
 {{-- FEATURES SECTION --}}
-<section class="py-24 bg-white">
+<section id="featuresSection" class="py-24 bg-white">
     <div class="max-w-7xl mx-auto px-6">
         <div class="text-center mb-16" data-aos="fade-down" data-aos-duration="1000">
             <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Kenapa Memilih Kami?</h2>

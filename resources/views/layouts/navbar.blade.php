@@ -174,16 +174,101 @@
                         link.classList.add('text-white', 'hover:text-gray-200');
                     });
                 }
+                
+                // --- SCROLL SPY: Aktifkan Link Berdasarkan Section ---
+                updateActiveLink();
             }
 
             window.addEventListener('scroll', handleScroll);
             handleScroll(); // Init check
+            
+            // --- SCROLL SPY FUNCTION ---
+            function updateActiveLink() {
+                // SKIP scroll spy di halaman detail produk
+                if (window.location.pathname.includes('/produk/')) {
+                    // Di halaman detail produk, jangan ada yang bold merah
+                    const allNavLinks = document.querySelectorAll('.nav-link');
+                    allNavLinks.forEach(link => {
+                        link.classList.remove('!font-bold', '!text-red-600');
+                        
+                        // Restore normal color
+                        if (window.scrollY > 100) {
+                            if (link.closest('.md\\:flex')) {
+                                link.classList.add('text-gray-700');
+                            } else {
+                                link.classList.add('text-gray-800');
+                            }
+                        } else {
+                            if (link.closest('.md\\:flex')) {
+                                link.classList.add('text-white/90');
+                            }
+                        }
+                    });
+                    return; // Stop function
+                }
+                
+                const sections = [
+                    { id: 'faqSection', href: '#faqSection' },
+                    { id: 'tentangSection', href: '#tentangSection' },
+                    { id: 'produkSection', href: '#produkSection' },
+                    { id: 'home', href: '#home' }
+                ];
+                
+                let currentSection = '#home'; // Default
+                const scrollPosition = window.scrollY + 200; // Offset untuk navbar
+                
+                // Cari section yang sedang terlihat (dari paling bawah ke atas)
+                for (const section of sections) {
+                    const element = document.getElementById(section.id);
+                    if (element) {
+                        const offsetTop = element.offsetTop;
+                        
+                        if (scrollPosition >= offsetTop) {
+                            currentSection = section.href;
+                            break; // Stop saat ketemu section pertama
+                        }
+                    }
+                }
+                
+                // Update active state pada semua nav links
+                const allNavLinks = document.querySelectorAll('.nav-link');
+                allNavLinks.forEach(link => {
+                    const href = link.getAttribute('href');
+                    const isActive = href && (href.endsWith(currentSection) || href === currentSection);
+                    
+                    if (isActive) {
+                        // ACTIVE: Bold + Red
+                        link.classList.add('!font-bold', '!text-red-600');
+                        link.classList.remove('text-white', 'text-white/90', 'text-gray-700', 'text-gray-800');
+                    } else {
+                        // INACTIVE: Remove bold & red
+                        link.classList.remove('!font-bold', '!text-red-600');
+                        
+                        // Restore original colors based on scroll state
+                        if (window.scrollY > 100) {
+                            // Scrolled state
+                            if (link.closest('.md\\:flex')) { // Desktop
+                                link.classList.add('text-gray-700');
+                                link.classList.remove('text-white', 'text-white/90');
+                            } else { // Mobile
+                                link.classList.add('text-gray-800');
+                            }
+                        } else {
+                            // Hero state
+                            if (link.closest('.md\\:flex')) { // Desktop
+                                link.classList.add('text-white/90');
+                                link.classList.remove('text-gray-700');
+                            }
+                        }
+                    }
+                });
+            }
 
             // Mobile menu closes on link click
             const mobileLinks = menu.querySelectorAll('a');
             mobileLinks.forEach(link => {
                 link.addEventListener('click', () => {
-                    menu.classList.add('hidden');
+                    menu.classList.remove('open');
                     btn.classList.remove('active');
                 });
             });

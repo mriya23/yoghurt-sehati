@@ -24,7 +24,7 @@
                                 
                             </div>
                             
-                            <p class="text-gray-500 text-sm mb-4 line-clamp-4 leading-relaxed">
+                            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
                                 {{ $product['desc'] ?? 'Deskripsi produk belum tersedia.' }}
                             </p>
                         </div>
