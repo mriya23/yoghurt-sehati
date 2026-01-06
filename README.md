@@ -1,195 +1,261 @@
-## Capstone Project Kelompok 4 - Sistem Informasi Telkom University Purwokerto 2025
-Developed by Kelompok 4 - Capstone Project Sistem Informasi Telkom University Purwokerto 2025
-Kelompok 4 :
-1. Urip Yoga Pangestu (2211103102)
-2. Risnawati Sinaga (2211103100)
-3. Andi Syafar Ilham (2211103046)
+# 🥛 Yoghurt Sehati - Premium Homemade Yogurt
 
-# Refloreo Iterum - Platform E-Commerce Bibit Tanaman
+> Website e-commerce untuk produk yogurt homemade premium dengan sistem manajemen produk dan pemesanan.
 
-## Deskripsi Project
-Refloreo Iterum adalah platform e-commerce yang dikembangkan untuk UMKM pembibitan tanaman di Desa Petir, Kecamatan Kalibagor, Kabupaten Banyumas, Jawa Tengah. Platform ini bertujuan untuk memudahkan pelanggan dalam menjelajahi dan memesan berbagai jenis bibit tanaman unggulan secara online.
+![Laravel](https://img.shields.io/badge/Laravel-11.x-FF2D20?style=flat&logo=laravel)
+![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=flat&logo=php)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat&logo=mysql)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?style=flat&logo=tailwind-css)
 
-## Fitur Utama
+## 📖 Tentang Project
 
-### 1. Landing Page
-- **Hero Section**: Tampilan visual menarik dengan gambar background dan CTA untuk eksplorasi produk
-- **Katalog Produk**: Menampilkan produk berdasarkan kategori (Kayu dan Buah) dengan fitur "Lihat Semua"
-- **Section Tentang**: Informasi lengkap tentang perusahaan, layanan, dan keunggulan
-- **FAQ Section**: Pertanyaan yang sering diajukan dengan accordion interaktif
-- **Footer**: Informasi kontak, social media, menu navigasi, dan maps lokasi
+**Yoghurt Sehati** adalah website e-commerce yang menjual produk yogurt homemade premium dengan berbagai varian rasa. Website ini dilengkapi dengan:
 
-### 2. Manajemen Produk
-- Katalog produk dengan sistem kategori dinamis
-- Tampilan card produk dengan informasi:
-  - Gambar produk
-  - Nama dan deskripsi
-  - Harga
-  - Button WhatsApp untuk inquiry langsung
-- Pagination (10 produk per halaman)
-- Responsive design untuk mobile dan desktop
+-   🛒 Katalog produk yogurt dengan detail lengkap
+-   📱 Formulir pemesanan yang mudah
+-   👤 Dashboard admin untuk manajemen produk dan pesanan
+-   📊 Sistem inquiry/pemesanan
+-   🎨 Design modern dan responsive
 
-### 3. Sistem Navigasi
-- Navbar sticky dengan menu:
-  - Beranda
-  - Bibit (scroll to product section)
-  - Tentang (scroll to about section)
-- Mobile-friendly hamburger menu
-- ScrollSpy untuk active menu highlighting
+**Live Demo:** [https://yoghurtsehatipwt.web.id](https://yoghurtsehatipwt.web.id)
 
-### 4. Integrasi WhatsApp
-- Direct WhatsApp contact di setiap produk
-- Pre-filled message template dengan nama produk
-- WhatsApp button di section tentang untuk konsultasi umum
+---
 
-### 5. Back to Top Button
-- Floating button yang muncul saat scroll
-- Smooth scroll animation ke atas halaman
+## ✨ Fitur Utama
 
-### 6. SEO Ready
-- Meta tags untuk social media sharing
-- Responsive images dan lazy loading
-- Clean URL structure dengan route dinamis
+### 🌐 Frontend (Customer)
 
-## Teknologi yang Digunakan
+-   **Homepage** dengan banner hero dan section produk
+-   **Halaman Produk** dengan filter kategori dan varian rasa
+-   **Detail Produk** dengan informasi lengkap (komposisi, nilai gizi, harga)
+-   **Formulir Pemesanan** dengan pilihan flavor dan quantity
+-   **Halaman Tentang** dengan informasi produk dan manfaat
+-   **Design Responsive** (mobile-friendly)
 
-### Backend
-- **Laravel 12.32.5** - PHP Framework
-- **PHP 8.4.14** - Server-side language
-- **MySQL** - Database management
+### 🔐 Admin Panel
 
-### Frontend
-- **Blade Template Engine** - Laravel templating
-- **Tailwind CSS v4** - Utility-first CSS framework (via CDN)
-- **Vanilla JavaScript** - Interactive components
+-   **Login Authentication** untuk admin
+-   **Dashboard** dengan statistik pesanan
+-   **Manajemen Produk** (CRUD: Create, Read, Update, Delete)
+-   **Manajemen Pesanan/Inquiry** dengan status tracking
+-   **Update Status Pesanan** (unpaid/paid)
+-   **Manajemen Stock** otomatis saat pesanan dibayar
 
-### Database
-- Categories (Kategori produk)
-- Products (Data produk dengan relasi ke kategori)
-- Product Images (Gambar produk dengan relasi many-to-one)
-- Users (Sistem autentikasi untuk admin)
+---
 
-## Instalasi
+## 🛠️ Tech Stack
+
+| Frontend                                                                                                   | Backend                                                                                               | Database                                                                                    | Tools                                                                                              |
+| ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)                   | ![Laravel](https://img.shields.io/badge/Laravel_11-FF2D20?style=flat&logo=laravel&logoColor=white)    | ![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=flat&logo=mysql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)                |
+| ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)                      | ![PHP](https://img.shields.io/badge/PHP_8.2+-777BB4?style=flat&logo=php&logoColor=white)              |                                                                                             | ![Composer](https://img.shields.io/badge/Composer-885630?style=flat&logo=composer&logoColor=white) |
+| ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) | ![Blade](https://img.shields.io/badge/Blade_Templates-FF2D20?style=flat&logo=laravel&logoColor=white) |                                                                                             | ![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat&logo=npm&logoColor=white)                |
+
+---
+
+## 📦 Instalasi
 
 ### Prerequisites
-- PHP >= 8.1
-- Composer
-- MySQL/MariaDB
-- Node.js & NPM (optional untuk development)
 
-### Langkah Instalasi
+-   PHP >= 8.2
+-   Composer
+-   MySQL/MariaDB
+-   Node.js & NPM (untuk Vite)
 
-1. **Clone repository**
+### Step 1: Clone Repository
+
 ```bash
-git clone https://github.com/timurlauttt/capstone-project.git
-cd capstone-project
+git clone https://github.com/mriya23/yoghurt-sehati.git
+cd yoghurt-sehati
 ```
 
-2. **Install dependencies**
+### Step 2: Install Dependencies
+
 ```bash
+# Install PHP dependencies
 composer install
+
+# Install NPM dependencies
+npm install
 ```
 
-3. **Setup environment**
+### Step 3: Environment Setup
+
 ```bash
+# Copy .env file
 cp .env.example .env
+
+# Generate application key
 php artisan key:generate
 ```
 
-4. **Konfigurasi database**
-- Buat database baru dengan nama `capstone_project`
-- Update file `.env`:
-```
-DB_DATABASE=capstone_project
-DB_USERNAME=your_username
-DB_PASSWORD=your_password
+### Step 4: Database Configuration
+
+Edit file `.env` dan sesuaikan dengan database Anda:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=yoghurt_db
+DB_USERNAME=root
+DB_PASSWORD=
 ```
 
-5. **Migrasi database**
-```bash
-php artisan migrate:fresh
-```
+### Step 5: Database Migration
 
-6. **Seed data (optional)**
 ```bash
+# Run migrations
+php artisan migrate
+
+# Seed data (optional)
 php artisan db:seed
 ```
 
-7. **Jalankan server**
+### Step 6: Build Assets
+
 ```bash
+# Development
+npm run dev
+
+# Production
+npm run build
+```
+
+### Step 7: Run Application
+
+```bash
+# Run local server
 php artisan serve
 ```
 
-Aplikasi akan berjalan di `http://127.0.0.1:8000`
+Buka browser: `http://localhost:8000`
 
-## Struktur Database
+---
 
-### Categories Table
-- id (PK)
-- name (Nama kategori)
-- slug (URL-friendly name)
-- timestamps
+## 🗂️ Struktur Database
 
-### Products Table
-- id (PK)
-- category_id (FK)
-- title (Nama produk)
-- slug (URL-friendly name)
-- description (Deskripsi produk)
-- price (Harga)
-- stock (Stok tersedia)
-- is_visible (Status tampil/hide)
-- timestamps
+### Tabel: `products`
 
-### Product Images Table
-- id (PK)
-- product_id (FK)
-- path (Path file gambar)
-- sort_order (Urutan gambar)
-- timestamps
+| Column      | Type    | Description               |
+| ----------- | ------- | ------------------------- |
+| id          | BIGINT  | Primary Key               |
+| name        | VARCHAR | Nama produk               |
+| slug        | VARCHAR | URL-friendly name         |
+| category_id | BIGINT  | Foreign Key ke categories |
+| image       | VARCHAR | Path gambar produk        |
+| price       | DECIMAL | Harga produk              |
+| stock       | INTEGER | Stok tersedia             |
+| description | TEXT    | Deskripsi produk          |
 
-## Penggunaan
+### Tabel: `inquiries` (Pesanan)
 
-### Untuk Admin/Owner
-1. Login ke system (jika sudah implement auth)
-2. Kelola produk melalui dashboard admin
-3. Tambah/edit/hapus kategori dan produk
-4. Upload gambar produk
-5. Atur visibility produk
+| Column     | Type    | Description             |
+| ---------- | ------- | ----------------------- |
+| id         | BIGINT  | Primary Key             |
+| product_id | BIGINT  | Foreign Key ke products |
+| name       | VARCHAR | Nama pemesan            |
+| phone      | VARCHAR | Nomor telepon           |
+| address    | VARCHAR | Alamat pengiriman       |
+| qty        | INTEGER | Jumlah pesanan          |
+| message    | TEXT    | Catatan (flavor, dll)   |
+| status     | ENUM    | unpaid/paid             |
 
-### Untuk Customer
-1. Kunjungi homepage
-2. Browse produk berdasarkan kategori
-3. Klik "Lihat Semua" untuk melihat semua produk dalam kategori
-4. Klik icon WhatsApp di produk untuk inquiry
-5. Hubungi admin melalui WhatsApp untuk pemesanan
-6. Gunakan FAQ section untuk informasi umum
+---
 
-## Roadmap & Future Development
-- [ ] Sistem autentikasi admin
-- [ ] Dashboard admin untuk CRUD produk
-- [ ] Shopping cart functionality
-- [ ] Payment gateway integration
-- [ ] Order management system
-- [ ] Customer review & rating
-- [ ] Search & filter products
-- [ ] Multi-language support
+## 👤 Admin Access
 
-## Contact & Support
-- **WhatsApp**: +62 882-1617-8244
-- **Instagram**: @refloreoiterum
-- **Facebook**: @refloreoiterum
-- **Lokasi**: Dusun I, Petir, Kec. Kalibagor, Kabupaten Banyumas, Jawa Tengah
+**URL:** `/admin/login`
 
-## Credits
-Developed by Kelompok 4 - Capstone Project Sistem Informasi Telkom University Purwokerto 2025
-Kelompok 4 :
-1. Urip Yoga Pangestu (2211103102)
-2. Risnawati Sinaga (2211103100)
-3. Andi Syafar Ilham (2211103046)
+**Default Credentials:**
 
-## UI/UX Design Figma:
-https://www.figma.com/design/2WCf3gnt2juqhe5v8tRWCh/CAPSTONE?node-id=65-689&p=f&t=n1wFfi8bTesV93L8-0
+-   Email: `admin@yoghurtsehati.com`
+-   Password: `password123`
 
-## License
-This project is proprietary software developed for Refloreo Iterum UMKM.
+⚠️ **PENTING:** Ganti password default setelah instalasi!
+
+---
+
+## 📸 Screenshots
+
+### Homepage
+
+![Homepage](https://via.placeholder.com/800x400?text=Homepage+Screenshot)
+
+### Detail Produk
+
+![Product Detail](https://via.placeholder.com/800x400?text=Product+Detail+Screenshot)
+
+### Admin Dashboard
+
+![Admin Dashboard](https://via.placeholder.com/800x400?text=Admin+Dashboard+Screenshot)
+
+---
+
+## 🚀 Deployment
+
+Website ini di-deploy di **Rumahweb** dengan konfigurasi:
+
+-   **Hosting:** Shared Hosting
+-   **PHP Version:** 8.2
+-   **SSL:** Let's Encrypt (HTTPS)
+-   **Domain:** yoghurtsehatipwt.web.id
+
+### File Structure di Hosting:
+
+```
+/home/yogc8563/
+├── laravel_yoghurt/        # Main Laravel files
+│   ├── app/
+│   ├── bootstrap/
+│   ├── config/
+│   └── ...
+└── public_html/            # Document root
+    ├── index.php           # Points to laravel_yoghurt/public
+    └── .htaccess
+```
+
+---
+
+## 🤝 Kontribusi
+
+Kontribusi sangat diterima! Silakan:
+
+1. Fork repository ini
+2. Buat branch baru (`git checkout -b feature/AmazingFeature`)
+3. Commit perubahan (`git commit -m 'Add some AmazingFeature'`)
+4. Push ke branch (`git push origin feature/AmazingFeature`)
+5. Buat Pull Request
+
+---
+
+## 📝 License
+
+Project ini dibuat untuk keperluan **pameran/demo**.
+
+---
+
+## 📞 Kontak
+
+**Developer:** Mriya  
+**GitHub:** [@mriya23](https://github.com/mriya23)  
+**Website:** [yoghurtsehatipwt.web.id](https://yoghurtsehatipwt.web.id)
+
+---
+
+## 🙏 Acknowledgments
+
+-   [Laravel](https://laravel.com) - Web Framework
+-   [Tailwind CSS](https://tailwindcss.com) - CSS Framework
+-   [Rumahweb](https://rumahweb.com) - Hosting Provider
+-   [Font Awesome](https://fontawesome.com) - Icons
+
+---
+
+<div align="center">
+  
+**⭐ Jangan lupa beri star jika project ini bermanfaat! ⭐**
+
+Made with ❤️ by Mriya
+
+</div>
